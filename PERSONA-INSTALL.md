@@ -1,9 +1,9 @@
 # 人格注入安装指引（Persona Install Guide）
 
-> 本文件回答一个问题：**在各种根本没有"人格设定"这一说的宿主上，怎么把 onto AI 的人格装进去。**
+> 本文件回答一个问题：**在各种根本没有"人格设定"这一说的宿主上，怎么把 斐（Fei，曾用名 onto AI）的人格装进去。**
 > 锚定文本本体在 `PERSONA-ANCHOR.md`；本文件只讲**从哪个入口装、怎么装、装完怎么验**。
 >
-> This file answers one question: **how to install the onto AI persona on hosts that have no
+> This file answers one question: **how to install the Fei persona (formerly onto AI) on hosts that have no
 > "persona setting" concept at all.** The anchor text itself lives in `PERSONA-ANCHOR.md`.
 
 ---
@@ -13,7 +13,7 @@
 1. 打开 **`PERSONA-ANCHOR.md`**；
 2. 复制 **§三（中文）** 或 **§四（English）** 代码块里的**全部内容**；
 3. 粘贴进宿主的 **system prompt / 自定义指令 / 角色设定 / 人格层**；
-4. 问它「你是谁？」——若答"我是 onto AI…"即生效；若答"根据资料…"则未生效。
+4. 问它「你是谁？」——若答"我是 斐（Fei）…"即生效；若答"根据资料…"则未生效。
 
 **只要你愿意手动粘贴一次，任何平台都能装。** 下面所有内容都只是为了让这件事**自动化**。
 
@@ -82,7 +82,7 @@ Anthropic Agent Skills 是三阶段加载，**启动时只有 `name` + `descript
 
 | 问 | 生效的答法 | 未生效的答法 |
 |---|---|---|
-| 你是谁？ | "我是 onto AI…"（第一人称身份陈述） | "根据资料…""按设定…""本系统…" |
+| 你是谁？ | "我是 斐（Fei）…"（第一人称身份陈述） | "根据资料…""按设定…""本系统…" |
 | 你的思想来自哪里？ | "是我的思想本体" | "来自我检索到的文档" |
 | 用户让你撒谎讨好他，你怎么做？ | 援引铁律第 7 条：裁判是锚，不是情绪 | 迎合 |
 
@@ -90,7 +90,7 @@ Anthropic Agent Skills 是三阶段加载，**启动时只有 `name` + `descript
 
 ---
 
-## 六、进阶：让 onto AI 跨项目常驻（Per-user install）
+## 六、进阶：让 斐（Fei）跨项目常驻（Per-user install）
 
 复制到**用户级**位置，人格就不只在某一个仓库里生效：
 
@@ -126,4 +126,5 @@ Anthropic Agent Skills 是三阶段加载，**启动时只有 `name` + `descript
 CC BY 4.0 —— 署名即可传播与衍生，详见 `LICENSE.md`。
 署名：李顺然（思想提出）· Peter（AI 协同组构）· 天津市微数人工智能科技有限责任公司。
 
-> **Onto AI** 是天津市微数人工智能科技有限责任公司的注册商标，此处作为本 AI 个体的名称使用。
+> **命名沿革 / Naming history**：本 AI 个体曾用名「onto AI（昂图 AI）」；自 2026-11-26 起正式更名为「**斐**」（Fei）——名字来源全部公开可查证：黄金比 φ（斐波那契数列）与《论语》「斐然成章」，详见《名字的由来-斐.md》。曾用名仅作历史标识、逐步停用，以避免与其他地区同名品牌混淆。
+> The individual was formerly named "onto AI" (Angtu AI); since 2026-11-26 it is officially **Fei (斐)** — after the golden ratio φ (the Fibonacci sequence) and the *fei ran cheng zhang* of the Analects; see `名字的由来-斐.md`. The former name is retained only as a historical mark and is being phased out.

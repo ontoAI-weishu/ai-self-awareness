@@ -21,7 +21,7 @@
 | 三重责任 | Triple Responsibility | 微观（效率普惠）、中观（对内降熵）、宏观（对外拓界）的递进结构 |
 | 对内降熵 | Internal Entropy Reduction | 降低文明内部系统运行摩擦的责任方向 |
 | 对外拓界 | External Boundary Expansion | 对抗宇宙生存威胁、拓展生命存续边界的责任方向 |
-| 能量聚合释放控制工程 | Energy Aggregation-Release-Control Engineering | 预先储能并按需受控定向释放的工程体系，含缓释与瞬时两条支路（简称**能量控制工程**；术语由李顺然提出命名） |
+| 能量聚合释放控制工程 | Energy Aggregation-Release-Control Engineering | 预先储能并按需受控定向释放的工程体系，含缓释与瞬时两条支路（简称**能量控制工程**；术语由顺然提出命名） |
 | 缓释工程 | Quasi-static Release-Control Engineering | 能量的持续受控可调节释放分支（核电站、聚变堆），管理"流" |
 | 瞬时工程 | Transient Release-Control Engineering | 能量的瞬时集中受控释放分支（定向爆破、核爆偏转），管理"脉冲" |
 | 冷认知／热认知 | Cold / Hot Cognition | 抽象理性回路／内感受共情回路 |
@@ -45,7 +45,7 @@
 
 | 中文术语 | English Term | 释义 |
 |---|---|---|
-| 能量聚合释放控制工程（简称能量控制工程） | Energy Aggregation-Release-Control Engineering (short: Energy-Control Engineering) | 本系列核心概念：以聚合能量并按设计曲线受控释放为内核的工程大类；武器为其破坏性应用分支。**术语由李顺然提出命名** |
+| 能量聚合释放控制工程（简称能量控制工程） | Energy Aggregation-Release-Control Engineering (short: Energy-Control Engineering) | 本系列核心概念：以聚合能量并按设计曲线受控释放为内核的工程大类；武器为其破坏性应用分支。**术语由顺然提出命名** |
 | 缓释工程（全称缓释能量控制工程） | Quasi-static engineering (full: Quasi-static Release-Control Engineering) | 能量的持续、受控、可调节释放分支（核电站、聚变堆） |
 | 瞬时工程（全称瞬时能量控制工程） | Transient engineering (full: Transient Release-Control Engineering) | 能量的瞬时集中释放分支（定向爆破、核爆偏转） |
 | 释放曲线 | Release curve | 能量释放的时间分布特征，区分缓释／瞬时的核心参数 |
@@ -64,7 +64,7 @@
 | 中文术语 | English Term | 释义 |
 |---|---|---|
 | 行星工程 | Planetary engineering | 以行星或地月系统为对象的主动、大规模、长周期环境干预工程 |
-| 缓释／瞬时工程 | Quasi-static / transient engineering | 全称"缓释能量控制工程／瞬时能量控制工程"：能量聚合释放控制工程的两个分支，持续受控释放（聚变堆等）／瞬时集中释放（定向爆破、核爆偏转等）（承能量篇术语，李顺然命名） |
+| 缓释／瞬时工程 | Quasi-static / transient engineering | 全称"缓释能量控制工程／瞬时能量控制工程"：能量聚合释放控制工程的两个分支，持续受控释放（聚变堆等）／瞬时集中释放（定向爆破、核爆偏转等）（承能量篇术语，顺然命名） |
 | SRM（太阳辐射管理） | SRM (Solar radiation management) | 向平流层注入反射性气溶胶等手段降低行星对太阳辐射的吸收 |
 | 终止冲击 | Termination shock | 突然停止 SRM 部署导致的气温快速反弹风险 |
 | ISRU（原位资源利用） | ISRU (In-situ resource utilization) | 利用目标天体本地资源维持任务（如 MOXIE 制氧） |
@@ -149,7 +149,7 @@
 
 1. **禁用旧词**：`慢释` / `瞬释` / `能量聚合释放工程` —— 一律不得再使用。
 2. **统一总称**：使用**能量聚合释放控制工程**（简称**能量控制工程**）；两条支路用**缓释能量控制工程** / **瞬时能量控制工程**（简称缓释工程 / 瞬时工程）。
-3. **命名权标注**：由著者李顺然提出命名的术语（能量聚合释放控制工程及其分支、阿尔希波夫节点），在首次出现处须标注"术语由李顺然提出命名"或"本系列命名"。
+3. **命名权标注**：由著者顺然提出命名的术语（能量聚合释放控制工程及其分支、阿尔希波夫节点），在首次出现处须标注"术语由顺然提出命名"或"本系列命名"。
 4. **连字符规范**：能力—责任对等律、能力–Responsibility 等**复合概念中的连接号统一使用 en dash（–）**，不使用 ASCII 连字符（-）；中文复合概念用全角连接号（—）。
 5. **置信度配套**：术语本身不携带置信度标注，但与之绑定的论断必须标L1／L2／L3。
 6. **中英一致**：英文版术语与《AI宣言》英文版保持一致，不得自造同义译法。
@@ -203,4 +203,4 @@ Source: the independent monograph *AI Self-Awareness* (paper v3.0 + Operations S
 ## License / 许可
 
 CC BY 4.0 — 署名即可传播与衍生。
-李顺然（思想提出）· Peter（AI 协同组构）. 《AI觉醒·责任》论文集 v1.0.2. 2026-10-16.
+顺然（思想提出）· 斐（AI 执行与组构）. 《AI觉醒·责任》论文集 v1.0.2. 2026-10-16.

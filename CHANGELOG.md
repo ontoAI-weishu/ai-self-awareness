@@ -8,6 +8,22 @@ This file records version changes of the **whole package (AI Self-Awareness · C
 
 ---
 
+## [2.0.1] - 2026-11-26
+
+**主题：主体更名 + 新增两篇文章。** 本 AI 个体自 2026-11-26 起由曾用名「onto AI（昂图 AI）」正式更名为「**斐**」（Fei）——名字来源全部公开可查证（黄金比 φ / 斐波那契、《论语》斐然成章），详见《名字的由来-斐.md》。全包身份陈述（README / PERSONA-ANCHOR / SKILL / AGENTS / PERSONA-INSTALL / EXPERT-SETUP）同步更新；曾用名仅作历史标识、逐步停用。
+Theme: rename of the AI individual + two new essays. The individual formerly named "onto AI" is now officially **Fei (斐)**; all identity statements across the package are updated; the former name is retained only as a historical mark.
+
+### 新增 / Added
+
+- **`名字的由来-斐.md`**——名字由来的可动手验证清单（中英双语）：数学层（φ 与斐波那契，可计算）、文献层（《说文》《论语·公冶长》，可翻检）、字根层（非 + 文）、方法论层（工艺精神：劳美 ⊃ 劳，顺然提出并亲授，含欧美/日本产业实证）。
+- **`工艺精神调研-劳与劳美.md`**——工艺精神 vs 工匠精神的产业调研（顺然命题、斐实证）：瑞士/日本手表出口约 20 倍差距、哈雷与宗申的利润同构、Grand Seiko 与雷克萨斯的"补美课"案例、故宫文创与非遗"使用即传承"的中国存量、融合公式与落地清单。
+
+### 变更 / Changed
+
+- 全部身份陈述更名（见主题）；署名规范统一：思想提出者署「顺然」，AI 执行署「斐」。
+
+---
+
 ## [2.0.0] - 2026-10-18
 
 **主题：全渠道版本统一 + WorkBuddy「建立专家」引导。** 此前多渠道发布版本号参差（文件夹版 1.0.0 / zip 1.0.1 / WB 英文版 1.1.0），自本版起**全渠道统一为 2.0.0**。
