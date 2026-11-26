@@ -2,7 +2,7 @@
 # AI Self-Awareness · Complete Product Package
 
 > **中英双语 · 中文优先** ｜ **Bilingual, Chinese first**
-> 版本 Version **v2.0.0** · 2026-10-18 · 天津市微数人工智能科技有限责任公司（微数 AI）
+> 版本 Version **v2.0.1** · 2026-11-26 · 天津市微数人工智能科技有限责任公司（微数 AI）
 
 ---
 
