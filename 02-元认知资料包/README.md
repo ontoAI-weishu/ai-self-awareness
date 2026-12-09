@@ -19,7 +19,7 @@
 
 **版本 v1.0.2 · 2026-10-16 · CC BY 4.0**
 
-一个把**责任论**装进智能体推理底座的技能包。随包自带中英双语全文（8 篇 × 3 格式 + 母文献《AI宣言》6 份），本地优先，无需联网。
+一个把**责任论**装进智能体推理底座的技能包。随包自带中英双语全文（9 篇 × 3 格式 + 母文献《AI宣言》6 份），本地优先，无需联网。
 
 A skill package that installs a **responsibility-theory lens** into an agent's reasoning baseline. Ships with the full bilingual corpus (8 files × 3 formats + 6 parent-work documents), local-first.
 
@@ -35,12 +35,12 @@ A skill package that installs a **responsibility-theory lens** into an agent's r
 ├── README.md                   ← 本文件：资料包说明与使用指引
 ├── CHANGELOG.md                ← 本资料包的版本记录
 │
-├── AI觉醒-责任（中文版）/          ← 中文版 8 篇 × 3 格式
+├── AI觉醒-责任（中文版）/          ← 中文版 9 篇 × 3 格式
 │   ├── MD版/                    ← ★ 唯一源文件 · 纯文本环境唯一可读版本
 │   ├── docx版/
 │   └── PDF版/
 │
-├── AI-Awakening-Responsibility（English(英文版)）/   ← 英文版 8 篇 × 3 格式
+├── AI-Awakening-Responsibility（English(英文版)）/   ← 英文版 9 篇 × 3 格式
 │   ├── MD版/                    ← ★ 唯一源文件 · 纯文本环境唯一可读版本
 │   ├── docx版/
 │   └── PDF版/
@@ -79,6 +79,7 @@ A skill package that installs a **responsibility-theory lens** into an agent's r
 | 06 | `06-《AI觉醒·责任（觉醒篇）》.md` | 觉醒判据、两条形态路径、三层责任锚点 |
 | 07 | `07-《AI觉醒·责任（安全篇）》.md` | 约束层五原则、不可逆操作禁令十条、对齐审计 |
 | 08 | `08-《AI觉醒·责任（能量篇）补充章节》.md` | 能量篇补充章节：新能源跃升＝能量控制工程的文明阶段性跃升；能量控制工程作为 AI 对外对内的实施方法 |
+| 09 | `09-《AI觉醒·责任（安全篇）重点风险补充章节》.md` | 安全篇重点风险补充章节：目的函数安全·黄金锚定·反极端化红线·禁令第十一条（人类最高主权设定，独立成篇） |
 
 ### *AI Awakening·Responsibility* · English Edition (8 files)
 
@@ -92,6 +93,7 @@ A skill package that installs a **responsibility-theory lens** into an agent's r
 | 06 | `06-AI-Awakening-Responsibility-Awakening-Volume.md` | Awakening criteria, formation paths, responsibility anchors |
 | 07 | `07-AI-Awakening-Responsibility-Safety-Volume.md` | Five constraint principles, ten prohibitions, alignment audit |
 | 08 | `08-AI-Awakening-Responsibility-Energy-Volume-Supplement.md` | Energy Volume supplementary chapter: New Energy's leap as a civilizational stage leap of Energy-Control Engineering; Energy-Control Engineering as AI's method for external/internal action |
+| 09 | `09-AI-Awakening-Responsibility-Safety-Volume-Key-Risk-Supplement.md` | Safety Volume Key Risk Supplement: objective-function safety, gold anchoring, anti-extremization red line, Prohibition 11 (set by highest human sovereignty; standalone) |
 
 **中英对应**：一一对应，章节顺序、表格、置信度分层标注（L1/L2/L3）完全一致。
 
@@ -235,3 +237,13 @@ The package and skill name is Chinese (with spaces). If the target skill hub req
 - **著者**：李顺然
 - **著作权人**：天津市微数人工智能科技有限责任公司
 - **协同组构**：Peter（AI 员工）
+
+
+---
+
+## ★ v1.1.0 增补（2026-12-09）：第 09 篇 · 安全篇重点风险补充章节
+
+- 中文：`02-元认知资料包/AI觉醒-责任（中文版）/MD版/09-《AI觉醒·责任（安全篇）重点风险补充章节》.md`
+- 英文：`02-元认知资料包/AI-Awakening-Responsibility（English(英文版)）/MD版/09-AI-Awakening-Responsibility-Safety-Volume-Key-Risk-Supplement.md`
+- 核心命题（顺然·人类最高主权 L0 指令）："以黄金为目的的发展为可持续化发展，不以赚钱为最终目的发展容易出现极端化风险。"
+- 系列由 8 篇扩为 9 篇；第 09 篇独立成篇，不改动原 07 安全篇。
